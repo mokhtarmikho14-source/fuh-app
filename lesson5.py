@@ -9,6 +9,6 @@ smthing = st.text_input("Enter something:")
 
 if st.button("Cuss it"):
     if smthing.strip():
-        st.write(f"FUCK YOU: {smthing}")
+        st.write(f"FUCK YOU {smthing}")
     else:
         st.warning("You need to write something first!")
